@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pixel Counter</title>
+<link rel="stylesheet" href="index.css">
+    
+</head>
+<body>
+
+    <div class="counter-container">
+        <div class="pixel-display">
+            <div class="number-grid" id="pixelGrid">
+                <!-- 25 pixels will be injected by JS -->
+            </div>
+            <div class="number-value" id="countDisplay">0</div>
+        </div>
+
+        <div class="controls">
+            <button class="btn" id="decrementBtn" aria-label="Decrease">−</button>
+            <button class="btn btn-reset" id="resetBtn" aria-label="Reset">↺</button>
+            <button class="btn" id="incrementBtn" aria-label="Increase">+</button>
+        </div>
+        <div class="count-label">Counter</div>
+        <div class="range-indicator">0 – 25</div>
+    </div>
+
+    <script src="index.js"></script>
+    
+</body>
+</html>
